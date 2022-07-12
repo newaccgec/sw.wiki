@@ -43,7 +43,8 @@ https://wisdomtic.cf/81
 https://tylee82.tistory.com/296
 
 * 단절점
-
 https://loosie.tistory.com/m/594
-
 https://platform.samsungcic.com/#/contents/home/CONT2021021915521671
+
+*단절선
+https://loosie.tistory.com/757
