@@ -32,5 +32,7 @@ https://wisdomtic.cf/81
 https://tylee82.tistory.com/296
 
 단절점
-https://steady-coding.tistory.com/250
+
+https://loosie.tistory.com/m/594
+
 https://platform.samsungcic.com/#/contents/home/CONT2021021915521671
