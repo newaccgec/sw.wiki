@@ -1,32 +1,40 @@
-다익스트라
+* 다익스트라
+
 https://codingnojam.tistory.com/46
 
-벨만포드
+* 벨만포드
+
 https://loosie.tistory.com/162
 
-플로이드 워셜 
+* 플로이드 워셜 
+
 https://sskl660.tistory.com/61
 
-슬라이딩윈도우 투포인터
+* 슬라이딩윈도우 투포인터
+
 https://blog.naver.com/hoo3164/222672446138
 
-크루스칼MST
+* 크루스칼MST
+
 https://blog.naver.com/ssarang8649/221038259400
 
-위상정렬
+* 위상정렬
+
 https://blog.naver.com/ssarang8649/220988436553
 
-인덱스트리
+* 인덱스트리
+
 https://blog.naver.com/sr4/222412087977
 
 https://blog.naver.com/PostView.nhn?blogId=sweetgirl0111&logNo=222276677369&parentCategoryNo=&categoryNo=&viewDate=&isShowPopularPosts=false&from=postView
 
 https://code0xff.tistory.com/49
 
-LCA
+* LCA
+
 https://github.com/newaccgec/sw
 
-파라메트릭 서치
+* 파라메트릭 서치
 
 https://9327144.tistory.com/entry/%ED%8C%8C%EB%9D%BC%EB%A9%94%ED%8A%B8%EB%A6%AD-%EC%84%9C%EC%B9%98Parametric-Search
 
@@ -34,7 +42,7 @@ https://wisdomtic.cf/81
 
 https://tylee82.tistory.com/296
 
-단절점
+* 단절점
 
 https://loosie.tistory.com/m/594
 
