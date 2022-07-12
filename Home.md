@@ -27,8 +27,11 @@ LCA
 https://github.com/newaccgec/sw
 
 파라메트릭 서치
+
 https://9327144.tistory.com/entry/%ED%8C%8C%EB%9D%BC%EB%A9%94%ED%8A%B8%EB%A6%AD-%EC%84%9C%EC%B9%98Parametric-Search
+
 https://wisdomtic.cf/81
+
 https://tylee82.tistory.com/296
 
 단절점
