@@ -53,3 +53,7 @@
 * 단절선
 
   https://loosie.tistory.com/757
+
+* 이진탐색
+
+  https://minhamina.tistory.com/127
