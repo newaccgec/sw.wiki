@@ -58,6 +58,10 @@
 
   https://minhamina.tistory.com/127
 
+* LCA 최소공통조상
+
+  https://velog.io/@lre12/LCA-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98Lowest-Common-Ancestor
+
 * Comparator
   
   https://gmlwjd9405.github.io/2018/09/06/java-comparable-and-comparator.html)
