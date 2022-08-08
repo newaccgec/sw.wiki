@@ -57,3 +57,13 @@
 * 이진탐색
 
   https://minhamina.tistory.com/127
+
+* Comparator
+
+   Comparator<Point> myComparator = new Comparator<Point>() {
+     @Override
+     public int compare(Point p1, Point p2) { 위와 동일 }
+   };
+   Collections.sort(pointList, myComparator);
+
+*
