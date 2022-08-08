@@ -59,15 +59,5 @@
   https://minhamina.tistory.com/127
 
 * Comparator
-
-   Comparator<Point> myComparator = new Comparator<Point>() {
-
-     @Override
-
-     public int compare(Point p1, Point p2)
-
-   };
-
-   Collections.sort(pointList, myComparator);
-
-*
+  
+  https://gmlwjd9405.github.io/2018/09/06/java-comparable-and-comparator.html)
