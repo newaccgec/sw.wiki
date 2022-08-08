@@ -61,9 +61,13 @@
 * Comparator
 
    Comparator<Point> myComparator = new Comparator<Point>() {
+
      @Override
-     public int compare(Point p1, Point p2) { 위와 동일 }
+
+     public int compare(Point p1, Point p2)
+
    };
+
    Collections.sort(pointList, myComparator);
 
 *
