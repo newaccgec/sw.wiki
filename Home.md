@@ -43,16 +43,6 @@
   https://tylee82.tistory.com/296
 
 
-* 단절점
-
-  https://loosie.tistory.com/m/594
-
-  https://platform.samsungcic.com/#/contents/home/CONT2021021915521671
-
-
-* 단절선
-
-  https://loosie.tistory.com/757
 
 * 이진탐색
 
@@ -62,6 +52,26 @@
 
   https://velog.io/@lre12/LCA-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98Lowest-Common-Ancestor
 
+* 로워바운드 (이상), 어퍼바운드 (초과)
+
+  https://velog.io/@junhok82/lowerbound-upperbound
+
 * Comparator
   
   https://gmlwjd9405.github.io/2018/09/06/java-comparable-and-comparator.html)
+
+
+
+
+
+
+
+* 단절점
+
+  https://loosie.tistory.com/m/594
+
+  https://platform.samsungcic.com/#/contents/home/CONT2021021915521671
+
+* 단절선
+
+  https://loosie.tistory.com/757
