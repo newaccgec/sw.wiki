@@ -54,6 +54,8 @@
 
 * 로워바운드 (이상), 어퍼바운드 (초과)
 
+  https://velog.io/@lre12/Lower-Bound-Upper-Bound
+
   https://velog.io/@junhok82/lowerbound-upperbound
 
 * Comparator
