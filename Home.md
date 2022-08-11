@@ -68,7 +68,12 @@
 
   https://selfinvestfriends.tistory.com/22
 
-
+* 시간계산
+    	long beforeTime = System.currentTimeMillis();
+        long afterTime = System.currentTimeMillis(); // 코드 실행 후에 시간 받아오기
+        double secDiffTime = (afterTime - beforeTime) / 1000.0; //두 시간에 차 계산
+        System.out.println("Running Time : " + secDiffTime + "초");        
+  
 --------------------------------------------------------------------------------------------------
 * 미출제
 
