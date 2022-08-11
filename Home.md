@@ -69,7 +69,7 @@
   https://selfinvestfriends.tistory.com/22
 
 
-
+* Java 중복제거 코드
 
   public static List<String> getDistinctHashSet(List<String> originList) {
 
