@@ -68,6 +68,19 @@
 
   https://selfinvestfriends.tistory.com/22
 
+public static List<String> getDistinctHashSet(List<String> originList) {
+
+        List<String> resultList = new ArrayList<String>();
+
+        HashSet<String> distinctData = new HashSet<String>(originList);
+
+        resultList = new ArrayList<String>(distinctData);
+
+        return resultList;
+    }
+
+
+
 * 시간계산
 
     	long beforeTime = System.currentTimeMillis();
