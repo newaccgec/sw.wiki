@@ -58,6 +58,8 @@
 
   https://velog.io/@junhok82/lowerbound-upperbound
 
+  https://hee96-story.tistory.com/80
+
 * Comparator
   
   https://gmlwjd9405.github.io/2018/09/06/java-comparable-and-comparator.html)
