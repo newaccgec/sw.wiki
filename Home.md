@@ -114,9 +114,11 @@
             		lis[idx++] = A[i];
             	else
             	{
-            		tmp = Arrays.binarySearch(lis, 0,idx,A[i]);
-            		lis[tmp < 0 ? -tmp -1:tmp] = A[i];
-            		
+            		//tmp = Arrays.binarySearch(lis, 0,idx,A[i]);
+            		//lis[tmp < 0 ? -tmp -1:tmp] = A[i];
+
+            		tmp = LowerBound(0, idx, A[i], lis);
+            		lis[tmp] = A[i];
             	}
             }
 --------------------------------------------------------------------------------------------------
