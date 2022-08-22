@@ -107,7 +107,7 @@
   https://zero-iron.tistory.com/44
 
 * lis
-  
+            int idx = 0;
             for(int i=0 ; i<N ; i++) 
             {
             	if(idx ==0 || lis[idx-1] < A[i])
