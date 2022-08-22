@@ -108,10 +108,12 @@
 
 * lis
   
-            for(int i=0 ; i<N ; i++) {
+            for(int i=0 ; i<N ; i++) 
+           {
             	if(idx ==0 || lis[idx-1] < A[i])
             		lis[idx++] = A[i];
-            	else{
+            	else
+                {
             		tmp = Arrays.binarySearch(lis, 0,idx,A[i]);
             		lis[tmp < 0 ? -tmp -1:tmp] = A[i];
             		
